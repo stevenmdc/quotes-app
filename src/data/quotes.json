@@ -1,0 +1,284 @@
+{
+  "profiles": [
+    {
+      "id": "warren-buffett",
+      "name": "Warren Buffett",
+      "image": "/profiles/warren-buffett-epargne.webp",
+      "quotes": [
+        {
+          "id": "epargne",
+          "fr": {
+            "text": "N’épargnez pas ce qui reste après avoir dépensé. Dépensez ce qui reste après avoir épargné.",
+            "emphasis": "après avoir épargné."
+          },
+          "en": {
+            "text": "Do not save what is left after spending, but spend what is left after saving.",
+            "emphasis": ["spend", "after saving."]
+          }
+        },
+        {
+          "id": "achats",
+          "image": "/profiles/warren-buffett-achats.webp",
+          "fr": {
+            "text": "Si vous achetez des choses dont vous n’avez pas besoin, vous devrez bientôt vendre celles dont vous avez besoin.",
+            "emphasis": "vendre celles dont vous avez besoin."
+          },
+          "en": {
+            "text": "If you buy things you do not need, soon you will have to sell things you need.",
+            "emphasis": "sell things you need."
+          }
+        },
+        {
+          "id": "risque",
+          "image": "/profiles/warren-buffett-risque.webp",
+          "fr": {
+            "text": "Le risque vient de ne pas savoir ce que l’on fait.",
+            "emphasis": "ne pas savoir ce que l’on fait."
+          },
+          "en": {
+            "text": "Risk comes from not knowing what you’re doing.",
+            "emphasis": "not knowing what you’re doing."
+          }
+        },
+        {
+          "id": "justesse",
+          "image": "/profiles/warren-buffett-justesse.webp",
+          "fr": {
+            "text": "Il suffit de réussir quelques choses dans la vie, tant que vous ne faites pas trop d’erreurs.",
+            "emphasis": "pas trop d’erreurs."
+          },
+          "en": {
+            "text": "You only have to do a very few things right in your life so long as you don’t do too many things wrong.",
+            "emphasis": "don’t do too many things wrong."
+          }
+        },
+        {
+          "id": "ambition",
+          "image": "/profiles/warren-buffett-ambition.webp",
+          "fr": {
+            "text": "J’ai toujours su que je deviendrais riche. Je crois que je n’en ai jamais douté une minute.",
+            "emphasis": "je n’en ai jamais douté"
+          },
+          "en": {
+            "text": "I always knew I was going to be rich. I don’t think I ever doubted it for a minute.",
+            "emphasis": "I ever doubted it"
+          }
+        },
+        {
+          "id": "honnetete",
+          "image": "/profiles/warren-buffett-honnetete.webp",
+          "fr": {
+            "text": "L’honnêteté est un cadeau très précieux. Ne l’attendez pas de gens qui manquent de générosité.",
+            "emphasis": "un cadeau très précieux."
+          },
+          "en": {
+            "text": "Honesty is a very expensive gift. Do not expect it from cheap people.",
+            "emphasis": "a very expensive gift."
+          }
+        },
+        {
+          "id": "entourage",
+          "image": "/profiles/warren-buffett-entourage.webp",
+          "fr": {
+            "text": "Il vaut mieux fréquenter des gens meilleurs que vous. Entourez-vous de personnes dont le comportement vous inspire, et vous évoluerez dans leur sens.",
+            "emphasis": "dont le comportement vous inspire,"
+          },
+          "en": {
+            "text": "It’s better to hang out with people better than you. Pick out associates whose behavior is better than yours and you’ll drift in that direction.",
+            "emphasis": "you’ll drift in that direction."
+          }
+        },
+        {
+          "id": "resultats",
+          "image": "/profiles/warren-buffett-resultats.webp",
+          "fr": {
+            "text": "Il n’est pas nécessaire de faire des choses extraordinaires pour obtenir des résultats extraordinaires.",
+            "emphasis": "des résultats extraordinaires."
+          },
+          "en": {
+            "text": "It is not necessary to do extraordinary things to get extraordinary results.",
+            "emphasis": "extraordinary results."
+          }
+        },
+        {
+          "id": "occasions",
+          "image": "/profiles/warren-buffett-occasions.webp",
+          "fr": {
+            "text": "On agit quand les occasions se présentent. J’ai eu des périodes où les idées se bousculaient, et de longues périodes où elles se faisaient rares.",
+            "emphasis": "quand les occasions se présentent."
+          },
+          "en": {
+            "text": "You do things when the opportunities come along. I’ve had periods in my life when I’ve had a bundle of ideas come along, and I’ve had long dry spells.",
+            "emphasis": "when the opportunities come along."
+          }
+        },
+        {
+          "id": "patience",
+          "fr": {
+            "text": "Quelle que soit l’ampleur du talent ou des efforts, certaines choses prennent simplement du temps. On ne peut pas faire un bébé en un mois en mettant neuf femmes enceintes.",
+            "emphasis": "certaines choses prennent simplement du temps."
+          },
+          "en": {
+            "text": "However talented you are or however hard you work, some things simply take time. Getting nine women pregnant won’t give you a baby in a month.",
+            "emphasis": "some things simply take time."
+          }
+        },
+        {
+          "id": "peur-et-avidite",
+          "image": "/profiles/warren-buffett-achats.webp",
+          "fr": {
+            "text": "Être craintifs quand les autres sont avides, et avides quand les autres sont craintifs.",
+            "emphasis": ["les autres sont avides,", "les autres sont craintifs."]
+          },
+          "en": {
+            "text": "Be fearful when others are greedy, and greedy when others are fearful.",
+            "emphasis": ["others are greedy,", "others are fearful."]
+          }
+        },
+        {
+          "id": "consensus",
+          "image": "/profiles/warren-buffett-risque.webp",
+          "fr": {
+            "text": "On paie très cher en Bourse un consensus optimiste.",
+            "emphasis": "un consensus optimiste."
+          },
+          "en": {
+            "text": "You pay a very high price in the stock market for a cheery consensus.",
+            "emphasis": "a cheery consensus."
+          }
+        },
+        {
+          "id": "marches-haussiers",
+          "image": "/profiles/warren-buffett-justesse.webp",
+          "fr": {
+            "text": "Les marchés haussiers peuvent masquer les lois mathématiques, mais ils ne peuvent pas les abroger.",
+            "emphasis": "ne peuvent pas les abroger."
+          },
+          "en": {
+            "text": "Bull markets can obscure mathematical laws, but they cannot repeal them.",
+            "emphasis": "cannot repeal them."
+          }
+        },
+        {
+          "id": "casino",
+          "image": "/profiles/warren-buffett-ambition.webp",
+          "fr": {
+            "text": "Le casino se trouve désormais dans de nombreux foyers.",
+            "emphasis": "dans de nombreux foyers."
+          },
+          "en": {
+            "text": "The casino now resides in many homes.",
+            "emphasis": "in many homes."
+          }
+        },
+        {
+          "id": "reputation",
+          "image": "/profiles/warren-buffett-honnetete.webp",
+          "fr": {
+            "text": "Nous pouvons nous permettre de perdre de l’argent, même beaucoup. Mais pas de perdre la moindre parcelle de notre réputation.",
+            "emphasis": "la moindre parcelle de notre réputation."
+          },
+          "en": {
+            "text": "We can afford to lose money, even a lot of money. But we can’t afford to lose reputation, even a shred of reputation.",
+            "emphasis": "even a shred of reputation."
+          }
+        },
+        {
+          "id": "bateau",
+          "image": "/profiles/warren-buffett-entourage.webp",
+          "fr": {
+            "text": "Si votre bateau prend constamment l’eau, mieux vaut consacrer votre énergie à changer de bateau qu’à colmater les fuites.",
+            "emphasis": "changer de bateau"
+          },
+          "en": {
+            "text": "If your boat keeps leaking, you’re better off putting your energy into finding another boat than patching the leaks.",
+            "emphasis": "finding another boat"
+          }
+        },
+        {
+          "id": "berkshire",
+          "image": "/profiles/warren-buffett-resultats.webp",
+          "fr": {
+            "text": "Ma première erreur, bien sûr, a été de prendre le contrôle de Berkshire.",
+            "emphasis": "prendre le contrôle de Berkshire."
+          },
+          "en": {
+            "text": "My first mistake, of course, was in buying control of Berkshire.",
+            "emphasis": "buying control of Berkshire."
+          }
+        },
+        {
+          "id": "affaires-et-caractere",
+          "image": "/profiles/warren-buffett-occasions.webp",
+          "fr": {
+            "text": "Nous n’avons jamais réussi à faire une bonne affaire avec une mauvaise personne.",
+            "emphasis": "avec une mauvaise personne."
+          },
+          "en": {
+            "text": "We’ve never succeeded in making a good deal with a bad person.",
+            "emphasis": "with a bad person."
+          }
+        },
+        {
+          "id": "croissance-et-capital",
+          "fr": {
+            "text": "Le pire type d’entreprise est celle qui se développe rapidement, nécessite beaucoup de capitaux pour financer sa croissance et ne gagne ensuite que peu ou pas d’argent.",
+            "emphasis": "peu ou pas d’argent."
+          },
+          "en": {
+            "text": "The worst kind of business expands quickly, needs a great deal of capital to fund that expansion, and ends up making little or no money.",
+            "emphasis": "little or no money."
+          }
+        },
+        {
+          "id": "corriger-ses-erreurs",
+          "image": "/profiles/warren-buffett-achats.webp",
+          "fr": {
+            "text": "Le péché capital consiste à tarder à corriger ses erreurs.",
+            "emphasis": "tarder à corriger ses erreurs."
+          },
+          "en": {
+            "text": "The cardinal sin is delaying the correction of mistakes.",
+            "emphasis": "delaying the correction of mistakes."
+          }
+        },
+        {
+          "id": "deficit",
+          "image": "/profiles/warren-buffett-risque.webp",
+          "fr": {
+            "text": "Je pourrais mettre fin au déficit en cinq minutes. Il suffit de voter une loi stipulant que, chaque fois que le déficit dépasse 3 % du PIB, aucun membre du Congrès en exercice ne peut se représenter.",
+            "emphasis": "le déficit dépasse 3 % du PIB,"
+          },
+          "en": {
+            "text": "I could end the deficit in five minutes. Pass a law barring every incumbent member of Congress from running for re-election whenever the deficit exceeds 3% of GDP.",
+            "emphasis": "the deficit exceeds 3% of GDP."
+          }
+        },
+        {
+          "id": "capitalisme",
+          "image": "/profiles/warren-buffett-justesse.webp",
+          "fr": {
+            "text": "Le capitalisme a ses défauts et ses abus […] mais il peut aussi accomplir des merveilles qu’aucun autre système économique ne peut égaler.",
+            "emphasis": "accomplir des merveilles"
+          },
+          "en": {
+            "text": "Capitalism has its faults and abuses […] but it can also work wonders no other economic system can match.",
+            "emphasis": "work wonders"
+          }
+        },
+        {
+          "id": "guerre-des-classes",
+          "image": "/profiles/warren-buffett-ambition.webp",
+          "fr": {
+            "text": "Il y a bien une guerre des classes, mais c’est ma classe, celle des riches, qui mène la guerre, et nous sommes en train de la gagner.",
+            "emphasis": "c’est ma classe, celle des riches,"
+          },
+          "en": {
+            "text": "There’s class warfare, all right, but it’s my class, the rich class, that’s making war, and we’re winning.",
+            "emphasis": "it’s my class, the rich class,"
+          }
+        }
+      ]
+    }
+  ]
+}

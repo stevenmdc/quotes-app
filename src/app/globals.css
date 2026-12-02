@@ -1,26 +1,429 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  color-scheme: dark;
+  background: #000;
+  color: #faf9f7;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-interface), Arial, sans-serif;
+}
+
+.showcase {
+  --capture-gutter: max(4rem, calc(env(safe-area-inset-top) + 2.5rem), calc(env(safe-area-inset-bottom) + 2.5rem));
+  position: relative;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: var(--capture-gutter) 1rem;
+  overflow: clip;
+  isolation: isolate;
+  background: #0b0b0b;
+}
+
+.capture-stage {
+  position: relative;
+  width: min(1280px, calc(100vw - 2rem), max(1px, calc((100svh - 2 * var(--capture-gutter)) * 16 / 9)));
+}
+
+.capture-frame {
+  --quote-typeface: var(--font-quote), "Arial Narrow", sans-serif;
+  --quote-size: 4.7cqw;
+  --long-quote-size: 3.8cqw;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  container-type: inline-size;
+  overflow: clip;
+  background: #000;
+}
+
+.capture-frame[data-outlined="true"] {
+  outline: 1px solid #d5d5d5;
+}
+
+.capture-frame[data-font="serif"] {
+  --quote-typeface: var(--font-serif-quote), Georgia, serif;
+  --quote-size: 4.2cqw;
+  --long-quote-size: 3.45cqw;
+}
+
+.capture-frame[data-font="sans"] {
+  --quote-typeface: var(--font-interface), Arial, sans-serif;
+  --quote-size: 4.15cqw;
+  --long-quote-size: 3.4cqw;
+}
+
+.capture-frame[data-bold="false"] .quote-text strong {
+  font-weight: inherit;
+}
+
+.quote-slide {
+  position: relative;
+  display: grid;
+  height: 100%;
+  grid-template-columns: 49% 51%;
+  align-items: center;
+}
+
+.portrait {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 58%;
+  mask-image: linear-gradient(to right, #000 78%, transparent 95%);
+}
+
+.portrait img {
+  object-fit: cover;
+  object-position: center 36%;
+}
+
+.quote-copy {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  grid-column: 2;
+  justify-items: center;
+  gap: 4.2cqw;
+  padding: 5cqw 5.5cqw 13cqw 0;
+  text-align: center;
+}
+
+.quote-text {
+  max-width: 24ch;
+  font-family: var(--quote-typeface);
+  font-size: var(--quote-size);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.07;
+  text-wrap: balance;
+}
+
+.quote-text[data-long="true"] {
+  max-width: 32ch;
+  font-size: var(--long-quote-size);
+}
+
+.quote-block {
+  position: relative;
+}
+
+.quote-author {
+  color: #ebe8e3;
+  font-size: 2.45cqw;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.2;
+  letter-spacing: -0.06em;
+}
+
+.quote-author span {
+  margin-inline-end: 0.22em;
+}
+
+.quote-slide[data-reversed="true"] {
+  grid-template-columns: 51% 49%;
+}
+
+.quote-slide[data-reversed="true"] .portrait {
+  inset: 0 0 0 auto;
+  mask-image: linear-gradient(to left, #000 78%, transparent 95%);
+}
+
+.quote-slide[data-reversed="true"] .portrait img {
+  object-position: left 36%;
+}
+
+.quote-slide[data-reversed="true"] .quote-copy {
+  grid-column: 1;
+  padding-inline: 5.5cqw 0;
+}
+
+.language-corner {
+  position: fixed;
+  inset: 0 0 auto auto;
+  z-index: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .language-corner {
+    width: 8rem;
+    aspect-ratio: 1;
+  }
+
+  .language-corner:not(:hover, :has(:focus-visible)) .language-control {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.language-control,
+.icon-control {
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 999px;
+  background: rgb(0 0 0 / 62%);
+  color: #c4c0bb;
+}
+
+.language-control {
+  position: absolute;
+  width: max-content;
+  top: max(1.5rem, env(safe-area-inset-top));
+  right: max(1.5rem, env(safe-area-inset-right));
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+}
+
+.language-control button {
+  display: grid;
+  min-width: 2.15rem;
+  min-height: 1.75rem;
+  place-items: center;
+  border-radius: inherit;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+}
+
+.language-control button[aria-pressed="true"],
+.icon-control[aria-pressed="true"] {
+  color: #fff;
+  background: rgb(255 255 255 / 17%);
+}
+
+.showcase-controls {
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  left: 50%;
+  display: flex;
+  gap: 0.5rem;
+  transform: translateX(-50%);
+}
+
+.icon-control {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+}
+
+.pause-icon {
+  width: 0.48rem;
+  height: 0.65rem;
+  border-inline: 1.5px solid currentColor;
+}
+
+.play-icon {
+  margin-left: 2px;
+  border-block: 0.32rem solid transparent;
+  border-left: 0.48rem solid currentColor;
+}
+
+.language-control button:hover,
+.icon-control:hover {
+  color: #fff;
+}
+
+.language-control button,
+.icon-control {
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.slide-progress {
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: rgb(255 255 255 / 50%);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+.settings-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(40rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  overflow: auto;
+  border: 1px solid #363630;
+  border-radius: 1.15rem;
+  background: #141412;
+  color: #faf9f7;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 55%);
+}
+
+.settings-dialog::backdrop {
+  background: rgb(0 0 0 / 68%);
+}
+
+.settings-header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #30302b;
+  background: #141412;
+}
+
+.settings-header h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.settings-rows {
+  padding: 0 1.5rem 0.25rem;
+}
+
+.settings-row {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 0.72fr) minmax(0, 1.55fr);
+  align-items: start;
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+  padding: 0.95rem 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.settings-row + .settings-row,
+.settings-effect,
+.settings-effect + .settings-row {
+  border-top: 1px solid #2b2b26;
+}
+
+.settings-effect summary {
+  padding: 0.95rem 0;
+  color: #e8dfcb;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settings-effect summary:focus-visible {
+  outline: 2px solid #e8dfcb;
+  outline-offset: 3px;
+}
+
+.settings-effect fieldset {
+  min-width: 0;
+}
+
+.settings-effect fieldset > .settings-row:first-child {
+  padding-top: 0.25rem;
+}
+
+.settings-row > label {
+  font-weight: 600;
+}
+
+.settings-field {
+  display: grid;
+  justify-items: start;
+  gap: 0.55rem;
+}
+
+.settings-field p {
+  color: #bab8b0;
+}
+
+.settings-field select {
+  width: min(100%, 14rem);
+  min-height: 2.25rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid #45453d;
+  border-radius: 0.45rem;
+  background: #1d1d1a;
+  cursor: pointer;
+}
+
+.settings-field :is(select, input):disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.settings-field :is(select, input):focus-visible {
+  outline: 2px solid #e8dfcb;
+  outline-offset: 3px;
+}
+
+.settings-switch {
+  display: grid;
+  align-items: center;
+  width: 2.5rem;
+  height: 1.4rem;
+  padding: 2px;
+  border: 1px solid #62625a;
+  border-radius: 999px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.settings-switch::before {
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 50%;
+  background: #a4a39a;
+  content: "";
+}
+
+.settings-switch:checked {
+  border-color: #e8dfcb;
+  background: #e8dfcb;
+}
+
+.settings-switch:checked::before {
+  justify-self: end;
+  background: #26241f;
+}
+
+.settings-range {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: min(100%, 14rem);
+}
+
+.settings-range input {
+  flex: 1;
+  min-width: 0;
+  accent-color: #e8dfcb;
+  cursor: pointer;
+}
+
+.settings-range output {
+  min-width: 2.1rem;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .language-control {
+    top: max(1rem, env(safe-area-inset-top));
+    right: max(1rem, env(safe-area-inset-right));
+  }
+}
+
+@media (max-width: 430px) {
+  .settings-header {
+    padding: 1rem;
+  }
+
+  .settings-rows {
+    padding-inline: 1rem;
+  }
+
+  .settings-row {
+    font-size: 0.8125rem;
+  }
 }
